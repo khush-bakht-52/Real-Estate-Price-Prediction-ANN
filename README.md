@@ -52,7 +52,10 @@ Portugal real estate listings dataset, with mixed numeric and categorical featur
 - Matplotlib
 
 
-## Authors
+## Author
 
-Layba Huda, Sobia Karim, **Khush Bakht Anwar**
+Khush Bakht Anwar
+
 Department of Software Engineering, Fatima Jinnah Women University, Rawalpindi, Pakistan
+
+Email: khushbakhtanwar052@gmail.com
